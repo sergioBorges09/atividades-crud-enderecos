@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Endereços</title>
+</head>
+<body>
+  <h1>Lista de Endereços</h1>
+  <a href="/enderecos/novo">Novo Endereço</a>
+  <ul>
+    <% enderecos.forEach(e => { %>
+      <li>
+        <%= e.rua %>, <%= e.numero %> - <%= e.bairro %>, <%= e.cidade %>/<%= e.estado %> - <%= e.cep %>
+        <a href="/enderecos/editar/<%= e.id %>">Editar</a>
+        <form action="/enderecos/deletar/<%= e.id %>" method="POST" style="display:inline;">
+          <button type="submit">Deletar</button>
+        </form>
+      </li>
+    <% }) %>
+  </ul>
+</body>
+</html>

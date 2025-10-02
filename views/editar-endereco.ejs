@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Editar Endereço</title>
+</head>
+<body>
+  <h1>Editar Endereço</h1>
+  <form action="/enderecos/editar/<%= endereco.id %>" method="POST">
+    <input name="rua" value="<%= endereco.rua %>" required />
+    <input name="numero" value="<%= endereco.numero %>" />
+    <input name="bairro" value="<%= endereco.bairro %>" required />
+    <input name="cidade" value="<%= endereco.cidade %>" required />
+    <input name="estado" value="<%= endereco.estado %>" maxlength="2" required />
+    <input name="cep" value="<%= endereco.cep %>" maxlength="9" required />
+    <button type="submit">Atualizar</button>
+  </form>
+</body>
+</html>

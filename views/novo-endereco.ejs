@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Novo Endereço</title>
+</head>
+<body>
+  <h1>Cadastrar Endereço</h1>
+  <form action="/enderecos/add" method="POST">
+    <input name="rua" placeholder="Rua" required />
+    <input name="numero" placeholder="Número" />
+    <input name="bairro" placeholder="Bairro" required />
+    <input name="cidade" placeholder="Cidade" required />
+    <input name="estado" placeholder="Estado (UF)" maxlength="2" required />
+    <input name="cep" placeholder="CEP (00000-000)" maxlength="9" required />
+    <button type="submit">Salvar</button>
+  </form>
+</body>
+</html>
